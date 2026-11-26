@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph SLAM with ArUco landmarks on TurtleBot 4 — Jemima Niquen Tapia</title>
+<meta name="description" content="EKF dead-reckoning plus incremental factor-graph optimisation with a custom Cartesian ArUco factor.">
+<meta name="author" content="Jemima Niquen Tapia">
+<meta property="og:title" content="Graph SLAM with ArUco landmarks on TurtleBot 4 — Jemima Niquen Tapia">
+<meta property="og:description" content="EKF dead-reckoning plus incremental factor-graph optimisation with a custom Cartesian ArUco factor.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><span class="brand-dot"></span>jemima.niquen</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../#about">About</a></li>
+    <li><a href="../#experience">Experience</a></li>
+    <li><a href="../#projects">Projects</a></li>
+    <li><a href="../#skills">Skills</a></li>
+    <li><a href="../#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="../#projects">← All projects</a></div>
+  <div class="p-head">
+    <div class="eyebrow">MSc · University of Girona</div>
+    <h1>Graph SLAM with ArUco landmarks on TurtleBot 4</h1>
+    <p class="summary">A loosely-coupled SLAM system: a lightweight EKF gives real-time odometry, and an iSAM2 factor graph (GTSAM) corrects the map globally every time an ArUco marker is seen.</p>
+    <div class="tags"><span class="tag-s">GTSAM</span><span class="tag-s">EKF</span><span class="tag-s">ArUco</span><span class="tag-s">ROS 2</span></div>
+  </div>
+  <div class="p-hero"><svg class="ill" id="ill-slam" viewBox="0 0 400 250" role="img" aria-label="Graph SLAM with ArUco landmarks on a TurtleBot" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<defs><path id="sl-route" d="M90 190 L78 140 L92 92 L140 64 L200 58 L262 62 L310 92 L322 142 L292 186 L230 198 L160 200 L90 190"/></defs>
+<rect class="ln" x="25" y="15" width="350" height="220" rx="4"/>
+<rect class="lnt" x="160" y="110" width="80" height="44" rx="3"/>
+<path class="mu" d="M90 190 L78 140 L92 92 L140 64 L200 58 L262 62 L310 92 L322 142 L292 186 L230 198 L160 200 L90 190"/>
+<line class="tl" x1="78" y1="140" x2="25" y2="112" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.080;0.090;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="92" y1="92" x2="25" y2="112" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.160;0.170;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="140" y1="64" x2="150" y2="15" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.240;0.250;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="200" y1="58" x2="150" y2="15" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.320;0.330;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="262" y1="62" x2="300" y2="15" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.400;0.410;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="310" y1="92" x2="300" y2="15" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.480;0.490;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="322" y1="142" x2="375" y2="150" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.560;0.570;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="292" y1="186" x2="375" y2="150" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.640;0.650;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="230" y1="198" x2="205" y2="235" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.720;0.730;.96;1" dur="11s" repeatCount="indefinite"/></line><line class="tl" x1="160" y1="200" x2="205" y2="235" style="stroke-dasharray:3 3;stroke-width:1.1" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.800;0.810;.96;1" dur="11s" repeatCount="indefinite"/></line>
+<path class="ln" d="M90 190 L78 140 L92 92 L140 64 L200 58 L262 62 L310 92 L322 142 L292 186 L230 198 L160 200 L90 190" stroke-dasharray="1200" stroke-dashoffset="1200" style="stroke-width:1.2">
+<animate attributeName="stroke-dashoffset" values="1200;0;0" keyTimes="0;.88;1" dur="11s" repeatCount="indefinite"/></path>
+<circle class="ln fp" cx="90" cy="190" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.000;0.010;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="78" cy="140" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.080;0.090;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="92" cy="92" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.160;0.170;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="140" cy="64" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.240;0.250;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="200" cy="58" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.320;0.330;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="262" cy="62" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.400;0.410;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="310" cy="92" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.480;0.490;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="322" cy="142" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.560;0.570;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="292" cy="186" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.640;0.650;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="230" cy="198" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.720;0.730;.96;1" dur="11s" repeatCount="indefinite"/></circle><circle class="ln fp" cx="160" cy="200" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.800;0.810;.96;1" dur="11s" repeatCount="indefinite"/></circle>
+<g transform="translate(25 112)"><rect class="ln fp" x="-8" y="-8" width="16" height="16"/><rect class="fs" x="-5" y="-5" width="4" height="4"/><rect class="fs" x="1" y="-1" width="4" height="4"/><rect class="fs" x="-5" y="1" width="3" height="4"/></g><g transform="translate(150 15)"><rect class="ln fp" x="-8" y="-8" width="16" height="16"/><rect class="fs" x="-5" y="-5" width="4" height="4"/><rect class="fs" x="1" y="-1" width="4" height="4"/><rect class="fs" x="-5" y="1" width="3" height="4"/></g><g transform="translate(300 15)"><rect class="ln fp" x="-8" y="-8" width="16" height="16"/><rect class="fs" x="-5" y="-5" width="4" height="4"/><rect class="fs" x="1" y="-1" width="4" height="4"/><rect class="fs" x="-5" y="1" width="3" height="4"/></g><g transform="translate(375 150)"><rect class="ln fp" x="-8" y="-8" width="16" height="16"/><rect class="fs" x="-5" y="-5" width="4" height="4"/><rect class="fs" x="1" y="-1" width="4" height="4"/><rect class="fs" x="-5" y="1" width="3" height="4"/></g><g transform="translate(205 235)"><rect class="ln fp" x="-8" y="-8" width="16" height="16"/><rect class="fs" x="-5" y="-5" width="4" height="4"/><rect class="fs" x="1" y="-1" width="4" height="4"/><rect class="fs" x="-5" y="1" width="3" height="4"/></g>
+<g>
+  <ellipse class="ac" rx="6" ry="4" style="stroke-dasharray:2 2"><animate attributeName="rx" values="6;16;5;16;5;16;5" dur="3.67s" repeatCount="indefinite"/><animate attributeName="ry" values="4;10;3;10;3;10;3" dur="3.67s" repeatCount="indefinite"/></ellipse>
+  <circle class="ln fp" r="8"/><line class="ac" x1="0" y1="0" x2="10" y2="0"/>
+  <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1" keyTimes="0;.88;1" calcMode="linear"><mpath href="#sl-route"/></animateMotion>
+</g>
+<text class="lab" x="168" y="128">EKF + iSAM2</text>
+<text class="lab" x="168" y="142">ARUCO FACTORS</text>
+</svg></div>
+  <div class="p-layout">
+    <article class="p-body"><h2>Approach</h2><ul><li>A <strong>custom observation factor</strong> in Cartesian body-frame coordinates with analytic Jacobians, which avoids the angle-wrapping problems of the bearing-range model.</li><li>Odometry, compass and prior factors, each with its own tuned noise model.</li><li><strong>Two-layer outlier rejection:</strong> an Individual Compatibility Nearest Neighbour gate plus a Huber robust estimator.</li><li>A sliding-window odometry buffer that matches image timestamps to robot poses and reduces landmark initialization error caused by camera latency.</li></ul><h2>Validation</h2><p>Tested in the Stonefish simulator and on a physical TurtleBot 4 (Create 3 base). The report also documents the sim-to-real problems we found and how we solved them.</p></article>
+    <aside class="aside"><dl><div><dt>When</dt><dd>Spring 2026</dd></div><div><dt>Where</dt><dd>University of Girona</dd></div><div><dt>Team</dt><dd>Team of 3</dd></div><div><dt>My role</dt><dd>Co-author · localization</dd></div><div><dt>Stack</dt><dd><div class="tags"><span class="tag-s">ROS 2</span><span class="tag-s">GTSAM / iSAM2</span><span class="tag-s">EKF</span><span class="tag-s">OpenCV</span><span class="tag-s">ArUco</span><span class="tag-s">Python</span><span class="tag-s">Stonefish</span></div></dd></div></dl></aside>
+  </div>
+  <nav class="p-nav"><a href="terrainhopper-ros2.html"><small>← Newer</small>TerrainHopper — ROS 2 control stack for a 400 kg rover</a><a class="next" href="turtlebot-exploration-planning.html"><small>Older →</small>Autonomous exploration &amp; next-best-view inspection</a></nav>
+</main>
+<footer><div class="wrap">
+  <span>© <span id="year">2026</span> Jemima Niquen Tapia</span>
+  <span class="mono">Illustrations drawn in SVG · hosted on GitHub Pages</span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

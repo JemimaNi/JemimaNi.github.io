@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy metering for an EV charging point — Jemima Niquen Tapia</title>
+<meta name="description" content="Selected, programmed and validated the energy-meter IC of an EV charging point prototype that was tested on Barcelona&#x27;s streets.">
+<meta name="author" content="Jemima Niquen Tapia">
+<meta property="og:title" content="Energy metering for an EV charging point — Jemima Niquen Tapia">
+<meta property="og:description" content="Selected, programmed and validated the energy-meter IC of an EV charging point prototype that was tested on Barcelona&#x27;s streets.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><span class="brand-dot"></span>jemima.niquen</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../#about">About</a></li>
+    <li><a href="../#experience">Experience</a></li>
+    <li><a href="../#projects">Projects</a></li>
+    <li><a href="../#skills">Skills</a></li>
+    <li><a href="../#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="../#projects">← All projects</a></div>
+  <div class="p-head">
+    <div class="eyebrow">BSc · Barcelona</div>
+    <h1>Energy metering for an EV charging point</h1>
+    <p class="summary">My Bachelor's thesis and internship at TeknoCEA: develop the energy-measurement part of a new EV charging point, from comparing ICs to testing them on a high-voltage evaluation platform.</p>
+    <div class="tags"><span class="tag-s">ADE9153A</span><span class="tag-s">SPI</span><span class="tag-s">KiCad</span><span class="tag-s">Power</span></div>
+  </div>
+  <div class="p-hero"><svg class="ill" id="ill-energy" viewBox="0 0 400 250" role="img" aria-label="Voltage and current waveforms measured by an energy metering IC over SPI" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<defs><clipPath id="em-clip"><rect x="40" y="18" width="320" height="112" rx="6"/></clipPath></defs>
+<rect class="ln" x="40" y="18" width="320" height="112" rx="6"/>
+<g clip-path="url(#em-clip)"><line class="gr" x1="80" y1="18" x2="80" y2="130"/><line class="gr" x1="120" y1="18" x2="120" y2="130"/><line class="gr" x1="160" y1="18" x2="160" y2="130"/><line class="gr" x1="200" y1="18" x2="200" y2="130"/><line class="gr" x1="240" y1="18" x2="240" y2="130"/><line class="gr" x1="280" y1="18" x2="280" y2="130"/><line class="gr" x1="320" y1="18" x2="320" y2="130"/><line class="gr" x1="40" y1="46" x2="360" y2="46"/><line class="gr" x1="40" y1="74" x2="360" y2="74"/><line class="gr" x1="40" y1="102" x2="360" y2="102"/>
+  <g><path class="ln" d="M40.0,76.0 L44.0,65.5 L48.0,56.0 L52.0,48.5 L56.0,43.7 L60.0,42.0 L64.0,43.7 L68.0,48.5 L72.0,56.0 L76.0,65.5 L80.0,76.0 L84.0,86.5 L88.0,96.0 L92.0,103.5 L96.0,108.3 L100.0,110.0 L104.0,108.3 L108.0,103.5 L112.0,96.0 L116.0,86.5 L120.0,76.0 L124.0,65.5 L128.0,56.0 L132.0,48.5 L136.0,43.7 L140.0,42.0 L144.0,43.7 L148.0,48.5 L152.0,56.0 L156.0,65.5 L160.0,76.0 L164.0,86.5 L168.0,96.0 L172.0,103.5 L176.0,108.3 L180.0,110.0 L184.0,108.3 L188.0,103.5 L192.0,96.0 L196.0,86.5 L200.0,76.0 L204.0,65.5 L208.0,56.0 L212.0,48.5 L216.0,43.7 L220.0,42.0 L224.0,43.7 L228.0,48.5 L232.0,56.0 L236.0,65.5 L240.0,76.0 L244.0,86.5 L248.0,96.0 L252.0,103.5 L256.0,108.3 L260.0,110.0 L264.0,108.3 L268.0,103.5 L272.0,96.0 L276.0,86.5 L280.0,76.0 L284.0,65.5 L288.0,56.0 L292.0,48.5 L296.0,43.7 L300.0,42.0 L304.0,43.7 L308.0,48.5 L312.0,56.0 L316.0,65.5 L320.0,76.0 L324.0,86.5 L328.0,96.0 L332.0,103.5 L336.0,108.3 L340.0,110.0 L344.0,108.3 L348.0,103.5 L352.0,96.0 L356.0,86.5 L360.0,76.0 L364.0,65.5 L368.0,56.0 L372.0,48.5 L376.0,43.7 L380.0,42.0 L384.0,43.7 L388.0,48.5 L392.0,56.0 L396.0,65.5 L400.0,76.0 L404.0,86.5 L408.0,96.0 L412.0,103.5 L416.0,108.3 L420.0,110.0 L424.0,108.3 L428.0,103.5 L432.0,96.0 L436.0,86.5 L440.0,76.0 L444.0,65.5 L448.0,56.0 L452.0,48.5 L456.0,43.7 L460.0,42.0 L464.0,43.7 L468.0,48.5 L472.0,56.0 L476.0,65.5 L480.0,76.0 L484.0,86.5 L488.0,96.0 L492.0,103.5 L496.0,108.3 L500.0,110.0 L504.0,108.3 L508.0,103.5 L512.0,96.0 L516.0,86.5 L520.0,76.0"/><path class="ac" d="M40.0,87.3 L44.0,81.6 L48.0,75.4 L52.0,69.3 L56.0,63.8 L60.0,59.5 L64.0,56.8 L68.0,56.0 L72.0,57.2 L76.0,60.2 L80.0,64.7 L84.0,70.4 L88.0,76.6 L92.0,82.7 L96.0,88.2 L100.0,92.5 L104.0,95.2 L108.0,96.0 L112.0,94.8 L116.0,91.8 L120.0,87.3 L124.0,81.6 L128.0,75.4 L132.0,69.3 L136.0,63.8 L140.0,59.5 L144.0,56.8 L148.0,56.0 L152.0,57.2 L156.0,60.2 L160.0,64.7 L164.0,70.4 L168.0,76.6 L172.0,82.7 L176.0,88.2 L180.0,92.5 L184.0,95.2 L188.0,96.0 L192.0,94.8 L196.0,91.8 L200.0,87.3 L204.0,81.6 L208.0,75.4 L212.0,69.3 L216.0,63.8 L220.0,59.5 L224.0,56.8 L228.0,56.0 L232.0,57.2 L236.0,60.2 L240.0,64.7 L244.0,70.4 L248.0,76.6 L252.0,82.7 L256.0,88.2 L260.0,92.5 L264.0,95.2 L268.0,96.0 L272.0,94.8 L276.0,91.8 L280.0,87.3 L284.0,81.6 L288.0,75.4 L292.0,69.3 L296.0,63.8 L300.0,59.5 L304.0,56.8 L308.0,56.0 L312.0,57.2 L316.0,60.2 L320.0,64.7 L324.0,70.4 L328.0,76.6 L332.0,82.7 L336.0,88.2 L340.0,92.5 L344.0,95.2 L348.0,96.0 L352.0,94.8 L356.0,91.8 L360.0,87.3 L364.0,81.6 L368.0,75.4 L372.0,69.3 L376.0,63.8 L380.0,59.5 L384.0,56.8 L388.0,56.0 L392.0,57.2 L396.0,60.2 L400.0,64.7 L404.0,70.4 L408.0,76.6 L412.0,82.7 L416.0,88.2 L420.0,92.5 L424.0,95.2 L428.0,96.0 L432.0,94.8 L436.0,91.8 L440.0,87.3 L444.0,81.6 L448.0,75.4 L452.0,69.3 L456.0,63.8 L460.0,59.5 L464.0,56.8 L468.0,56.0 L472.0,57.2 L476.0,60.2 L480.0,64.7 L484.0,70.4 L488.0,76.6 L492.0,82.7 L496.0,88.2 L500.0,92.5 L504.0,95.2 L508.0,96.0 L512.0,94.8 L516.0,91.8 L520.0,87.3"/>
+  <animateTransform attributeName="transform" type="translate" from="0 0" to="-80 0" dur="2s" repeatCount="indefinite"/></g>
+</g>
+<text x="50" y="34">V</text><text x="50" y="46" style="fill:var(--accent)">I</text>
+<text class="lab" x="270" y="124">CLASS B · ±1.3 %</text>
+<rect class="ln fp" x="40" y="150" width="92" height="66" rx="5"/>
+<text x="50" y="176" style="font-size:10px;font-weight:600">ADE9153A</text>
+<text class="lab" x="50" y="192">ENERGY IC</text>
+<path class="lnt" d="M52 150 v-6 M64 150 v-6 M76 150 v-6 M88 150 v-6 M100 150 v-6 M112 150 v-6 M52 216 v6 M64 216 v6 M76 216 v6 M88 216 v6 M100 216 v6 M112 216 v6"/>
+<rect class="ln fp" x="268" y="150" width="92" height="66" rx="5"/>
+<text x="280" y="176" style="font-size:10px;font-weight:600">MCU</text>
+<text class="lab" x="280" y="192">ARDUINO</text>
+<line class="lnt" x1="132" y1="166" x2="268" y2="166"/><text class="lab" x="182" y="163">SCLK</text><rect class="fa" x="0" y="164" width="6" height="4" rx="1"><animate attributeName="x" values="136;264" dur="1.4s" repeatCount="indefinite"/></rect><line class="lnt" x1="132" y1="180" x2="268" y2="180"/><text class="lab" x="182" y="177">MOSI</text><rect class="fa" x="0" y="178" width="6" height="4" rx="1"><animate attributeName="x" values="136;264" dur="1.7s" repeatCount="indefinite"/></rect><line class="lnt" x1="132" y1="194" x2="268" y2="194"/><text class="lab" x="182" y="191">MISO</text><rect class="fa" x="0" y="192" width="6" height="4" rx="1"><animate attributeName="x" values="264;136" dur="2.0s" repeatCount="indefinite"/></rect><line class="lnt" x1="132" y1="208" x2="268" y2="208"/><text class="lab" x="182" y="205">CS</text><rect class="fa" x="0" y="206" width="6" height="4" rx="1"><animate attributeName="x" values="136;264" dur="2.3s" repeatCount="indefinite"/></rect>
+<text class="lab" x="40" y="240">EV CHARGING POINT · ENERGY METERING · SPI</text>
+</svg></div>
+  <div class="p-layout">
+    <article class="p-body"><h2>Key numbers</h2><div class="metrics"><div class="metric"><b>Class B</b><span>accuracy reached</span></div><div class="metric"><b>≈1.3 %</b><span>mean measured error</span></div><div class="metric"><b>0.06–4.3 A</b><span>accurate current range</span></div></div><h2>Work</h2><ul><li>Studied current, voltage and power measurement methods, and compared metering ICs (ADE9153A, ATM90E26, MSP430AFE, STM32).</li><li>Programmed the <strong>ADE9153A</strong> over <strong>SPI</strong> from an Arduino, adapting its library and building the data-reading routine.</li><li>Designed the <strong>evaluation platform</strong> (schematic in KiCad, conductor sizing, protections) and tested it with real loads against a network analyzer.</li><li>Checked the meter against the regulations for energy meters.</li></ul><h2>Links</h2><ul><li><a href="https://www.elperiodico.cat/ca/barcelona/20230412/barcelona-prova-prototips-punts-recarrega-85905574" target="_blank" rel="noopener">Press: prototypes tested in Barcelona (El Periódico)</a></li></ul></article>
+    <aside class="aside"><dl><div><dt>When</dt><dd>Feb – Jul 2023</dd></div><div><dt>Where</dt><dd>TeknoCEA · EEBE–UPC Bachelor's thesis</dd></div><div><dt>Team</dt><dd>Start-up engineering team</dd></div><div><dt>My role</dt><dd>Electronics (thesis author)</dd></div><div><dt>Stack</dt><dd><div class="tags"><span class="tag-s">ADE9153A</span><span class="tag-s">Arduino</span><span class="tag-s">SPI</span><span class="tag-s">KiCad</span><span class="tag-s">Oscilloscope</span><span class="tag-s">Network analyzer</span></div></dd></div></dl></aside>
+  </div>
+  <nav class="p-nav"><a href="smartbox.html"><small>← Newer</small>SmartBox — microcontroller security box</a><a class="next" href="formula-student-imu.html"><small>Older →</small>Formula Student — IMU &amp; sensor network</a></nav>
+</main>
+<footer><div class="wrap">
+  <span>© <span id="year">2026</span> Jemima Niquen Tapia</span>
+  <span class="mono">Illustrations drawn in SVG · hosted on GitHub Pages</span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

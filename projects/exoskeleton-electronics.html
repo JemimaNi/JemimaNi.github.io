@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lower-limb exoskeleton — sensors &amp; motor communication — Jemima Niquen Tapia</title>
+<meta name="description" content="Electronics of a bionic exoskeleton that helps people with reduced leg mobility walk again.">
+<meta name="author" content="Jemima Niquen Tapia">
+<meta property="og:title" content="Lower-limb exoskeleton — sensors &amp; motor communication — Jemima Niquen Tapia">
+<meta property="og:description" content="Electronics of a bionic exoskeleton that helps people with reduced leg mobility walk again.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><span class="brand-dot"></span>jemima.niquen</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../#about">About</a></li>
+    <li><a href="../#experience">Experience</a></li>
+    <li><a href="../#projects">Projects</a></li>
+    <li><a href="../#skills">Skills</a></li>
+    <li><a href="../#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="../#projects">← All projects</a></div>
+  <div class="p-head">
+    <div class="eyebrow">Industry · CT Ingenieros</div>
+    <h1>Lower-limb exoskeleton — sensors &amp; motor communication</h1>
+    <p class="summary">A wearable exoskeleton where mechanics and electronics have to work closely together to give safe, reliable assistance at the hip and knee during walking.</p>
+    <div class="tags"><span class="tag-s">CAN</span><span class="tag-s">I²C</span><span class="tag-s">Sensors</span><span class="tag-s">Medical robotics</span></div>
+  </div>
+  <div class="p-hero"><svg class="ill" id="ill-exoskeleton" viewBox="0 0 400 250" role="img" aria-label="Lower-limb exoskeleton walking cycle with CAN bus to the joint motors" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<line class="lnt" x1="20" y1="214" x2="200" y2="214"/>
+
+<g transform="translate(110 70)"><g>
+  <animateTransform attributeName="transform" type="rotate" values="18;-22;18" dur="2.4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+  <line class="lnt" x1="0" y1="0" x2="0" y2="70" style="stroke-width:6;stroke-opacity:0.25"/>
+  <line class="lnt" x1="0" y1="0" x2="0" y2="70"/>
+  
+  
+  <g transform="translate(0 70)"><g>
+    <animateTransform attributeName="transform" type="rotate" values="38;6;38" dur="2.4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+    <line class="lnt" x1="0" y1="0" x2="0" y2="68" style="stroke-width:6;stroke-opacity:0.25"/>
+    <line class="lnt" x1="0" y1="0" x2="0" y2="68"/>
+    
+    <path class="lnt" d="M-4 68 L18 70"/>
+  </g></g>
+</g></g>
+<rect class="ln fp" x="70" y="34" width="26" height="42" rx="5"/>
+<rect class="ln" x="88" y="56" width="44" height="12" rx="4"/>
+
+<g transform="translate(110 70)"><g>
+  <animateTransform attributeName="transform" type="rotate" values="-22;18;-22" dur="2.4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+  <line class="ln" x1="0" y1="0" x2="0" y2="70" style="stroke-width:8;stroke-opacity:0.18"/>
+  <line class="ln" x1="0" y1="0" x2="0" y2="70"/>
+  
+<rect class="ln fp" x="-14" y="10" width="9" height="52" rx="4"/>
+<rect class="lnt" x="-6" y="20" width="10" height="10" rx="2"/>
+  <circle class="ac fp" cx="-8" cy="70" r="9"/><circle class="fa" cx="-8" cy="70" r="3"/>
+  <g transform="translate(0 70)"><g>
+    <animateTransform attributeName="transform" type="rotate" values="6;38;6" dur="2.4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+    <line class="ln" x1="0" y1="0" x2="0" y2="68" style="stroke-width:8;stroke-opacity:0.18"/>
+    <line class="ln" x1="0" y1="0" x2="0" y2="68"/>
+    <rect class="ln fp" x="-14" y="8" width="9" height="50" rx="4"/><rect class="lnt" x="-6" y="30" width="10" height="9" rx="2"/>
+    <path class="ln" d="M-4 68 L18 70"/>
+  </g></g>
+</g></g>
+<circle class="ac fp" cx="102" cy="70" r="9"/><circle class="fa" cx="102" cy="70" r="3"/>
+<text class="lab" x="20" y="232">GAIT ASSIST · KNEE + HIP ACTUATION</text>
+<line class="ac" x1="215" y1="98" x2="372" y2="98"/>
+<line class="ac" x1="215" y1="94" x2="372" y2="94" style="stroke-width:1;opacity:.5"/>
+<text class="lab" x="215" y="86">CAN BUS</text>
+<rect class="ln fp" x="215" y="118" width="34" height="22" rx="4"/><text class="lab" x="232" y="152" text-anchor="middle">CONTROL</text><line class="lnt" x1="232" y1="118" x2="232" y2="98"/><rect class="ln fp" x="255" y="118" width="34" height="22" rx="4"/><text class="lab" x="272" y="152" text-anchor="middle">HIP</text><line class="lnt" x1="272" y1="118" x2="272" y2="98"/><rect class="ln fp" x="295" y="118" width="34" height="22" rx="4"/><text class="lab" x="312" y="152" text-anchor="middle">KNEE</text><line class="lnt" x1="312" y1="118" x2="312" y2="98"/><rect class="ln fp" x="335" y="118" width="34" height="22" rx="4"/><text class="lab" x="352" y="152" text-anchor="middle">IMU</text><line class="lnt" x1="352" y1="118" x2="352" y2="98"/>
+<rect class="fa" x="0" y="93" width="8" height="6" rx="1"><animate attributeName="x" values="218;362" dur="1.6s" repeatCount="indefinite"/></rect>
+<rect class="fa" x="0" y="93" width="8" height="6" rx="1" opacity=".6"><animate attributeName="x" values="362;218" dur="2.3s" repeatCount="indefinite"/></rect>
+<path class="tl" d="M335 140 Q352 175 352 188" style="stroke-dasharray:3 3"/>
+<rect class="tl" x="330" y="188" width="44" height="20" rx="4"/>
+<text x="336" y="201" style="font-size:8px;fill:var(--teal)">I²C</text>
+<text class="lab" x="232" y="180">SENSORS · MOTOR DRIVERS</text>
+</svg></div>
+  <div class="p-layout">
+    <article class="p-body"><h2>My contribution</h2><ul><li>Communication with the joint motors over the <strong>CAN protocol</strong>.</li><li>Integration and reading of the sensors over <strong>I²C</strong>.</li><li>Testing the electronics together with the mechanical team on the assembled device.</li></ul></article>
+    <aside class="aside"><dl><div><dt>When</dt><dd>2024 – 2025</dd></div><div><dt>Where</dt><dd>CT Ingenieros · Barcelona</dd></div><div><dt>Team</dt><dd>Multidisciplinary engineering team</dd></div><div><dt>My role</dt><dd>Electronics</dd></div><div><dt>Stack</dt><dd><div class="tags"><span class="tag-s">CAN</span><span class="tag-s">I²C</span><span class="tag-s">Embedded C</span><span class="tag-s">Sensor integration</span><span class="tag-s">Lab instrumentation</span></div></dd></div></dl></aside>
+  </div>
+  <nav class="p-nav"><a href="robot-learning-hackathon-bilbao.html"><small>← Newer</small>Robot learning hackathon</a><a class="next" href="reconfigurable-production-lines.html"><small>Older →</small>R&amp;D — reconfigurable production lines</a></nav>
+</main>
+<footer><div class="wrap">
+  <span>© <span id="year">2026</span> Jemima Niquen Tapia</span>
+  <span class="mono">Illustrations drawn in SVG · hosted on GitHub Pages</span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

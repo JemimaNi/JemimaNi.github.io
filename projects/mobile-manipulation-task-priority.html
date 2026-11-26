@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task-priority pick-and-place with a mobile manipulator — Jemima Niquen Tapia</title>
+<meta name="description" content="A TurtleBot 2 with a 4-DoF SwiftPro arm finds an ArUco-tagged object, grasps it with a suction cup and transports it.">
+<meta name="author" content="Jemima Niquen Tapia">
+<meta property="og:title" content="Task-priority pick-and-place with a mobile manipulator — Jemima Niquen Tapia">
+<meta property="og:description" content="A TurtleBot 2 with a 4-DoF SwiftPro arm finds an ArUco-tagged object, grasps it with a suction cup and transports it.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><span class="brand-dot"></span>jemima.niquen</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../#about">About</a></li>
+    <li><a href="../#experience">Experience</a></li>
+    <li><a href="../#projects">Projects</a></li>
+    <li><a href="../#skills">Skills</a></li>
+    <li><a href="../#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="../#projects">← All projects</a></div>
+  <div class="p-head">
+    <div class="eyebrow">MSc · University of Girona</div>
+    <h1>Task-priority pick-and-place with a mobile manipulator</h1>
+    <p class="summary">The arm_control_v2 ROS&nbsp;2 package: a hierarchical task-priority controller running at 50&nbsp;Hz, coordinated by a finite-state machine for the full pick-and-place sequence.</p>
+    <div class="tags"><span class="tag-s">Kinematics</span><span class="tag-s">Task priority</span><span class="tag-s">State machine</span><span class="tag-s">ROS 2</span></div>
+  </div>
+  <div class="p-hero"><svg class="ill" id="ill-manip" viewBox="0 0 400 250" role="img" aria-label="Mobile manipulator picking an ArUco-tagged cube with task-priority control" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<line class="lnt" x1="20" y1="214" x2="380" y2="214"/>
+<g transform="translate(120 0)">
+  <rect class="ln fp" x="-62" y="186" width="124" height="22" rx="11"/>
+  <circle class="ln fp" cx="-34" cy="208" r="7"/><circle class="ln fp" cx="34" cy="208" r="7"/>
+  <line class="lnt" x1="-50" y1="186" x2="-50" y2="150"/><line class="lnt" x1="50" y1="186" x2="50" y2="150"/>
+  <line class="lnt" x1="-50" y1="168" x2="50" y2="168"/>
+  <rect class="ln fp" x="-60" y="144" width="120" height="8" rx="3"/>
+  <rect class="ln fp" x="-14" y="160" width="28" height="12" rx="2"/>
+  <text class="lab" x="-30" y="232">TURTLEBOT 2 + SWIFTPRO</text>
+  <g transform="translate(20 144)">
+    <rect class="ln fp" x="-16" y="-14" width="32" height="14" rx="3"/>
+    <g transform="translate(0 -14)"><g><animateTransform attributeName="transform" type="rotate" values="20;20;62;62;20;20" dur="6s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;.15;.4;.6;.85;1"/>
+      <line class="ln" x1="0" y1="0" x2="0" y2="-62" style="stroke-width:7;stroke-opacity:.18"/>
+      <line class="ln" x1="-3" y1="0" x2="-3" y2="-62"/><line class="lnt" x1="4" y1="-4" x2="4" y2="-58"/>
+      <circle class="ac fp" r="5"/>
+      <g transform="translate(0 -62)"><g><animateTransform attributeName="transform" type="rotate" values="95;95;70;70;95;95" dur="6s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;.15;.4;.6;.85;1"/>
+        <line class="ln" x1="0" y1="0" x2="0" y2="-72" style="stroke-width:6;stroke-opacity:.18"/>
+        <line class="ln" x1="0" y1="0" x2="0" y2="-72"/>
+        <circle class="ac fp" r="4.5"/>
+        <g transform="translate(0 -72)"><g><animateTransform attributeName="transform" type="rotate" values="-115;-115;-132;-132;-115;-115" dur="6s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;.15;.4;.6;.85;1"/>
+          <line class="ln" x1="0" y1="0" x2="0" y2="-12"/>
+          <path class="ac" d="M-6 -12 H6 L4 -16 H-4 Z" style="fill:var(--accent-soft)"/>
+        </g></g>
+      </g></g>
+    </g></g>
+  </g>
+</g>
+<g><g transform="translate(266 194)"><rect class="ln fp" x="-10" y="-10" width="20" height="20"/><rect class="fs" x="-6" y="-6" width="5" height="5"/><rect class="fs" x="1" y="0" width="5" height="5"/><rect class="fs" x="-6" y="2" width="4" height="4"/></g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0;0 -38;0 -38;0 0" keyTimes="0;.15;.42;.6;.85;1" dur="6s" repeatCount="indefinite"/></g>
+<path class="tl" d="M300 30 L266 176" style="stroke-dasharray:3 4"/>
+<text x="246" y="26" style="font-size:8px;fill:var(--teal)">ArUco pose</text>
+<g transform="translate(282 70)"><rect class="lnt" x="0" y="0" width="98" height="66" rx="5"/>
+<text class="lab" x="8" y="14">TASK PRIORITY</text>
+<text x="8" y="30" style="font-size:8px">1 · EE position</text>
+<text x="8" y="44" style="font-size:8px">2 · EE yaw</text>
+<text x="8" y="58" style="font-size:8px">3 · posture</text></g>
+</svg></div>
+  <div class="p-layout">
+    <article class="p-body"><h2>Key numbers</h2><div class="metrics"><div class="metric"><b>100 %</b><span>success over 5 simulated trials</span></div><div class="metric"><b>&lt; 2 cm</b><span>EE error at grasp</span></div><div class="metric"><b>50 Hz</b><span>control loop</span></div></div><h2>Control</h2><ul><li>Three-task hierarchy: <strong>end-effector position → end-effector yaw → joint posture</strong>, with each lower task working in the null space of the tasks above it.</li><li>Damped Least Squares pseudo-inverse with variable damping, for robust behaviour near singularities.</li><li>Full kinematics and Jacobian of the SwiftPro's parallel four-bar linkage.</li></ul><h2>Mission</h2><p>State machine: navigate → detect ArUco → align the base → approach → vacuum grasp → transport → release → retract.</p></article>
+    <aside class="aside"><dl><div><dt>When</dt><dd>Spring 2026</dd></div><div><dt>Where</dt><dd>University of Girona</dd></div><div><dt>Team</dt><dd>Team of 3</dd></div><div><dt>My role</dt><dd>Co-author · control</dd></div><div><dt>Stack</dt><dd><div class="tags"><span class="tag-s">ROS 2 Jazzy</span><span class="tag-s">Python</span><span class="tag-s">NumPy</span><span class="tag-s">Stonefish</span><span class="tag-s">ArUco</span><span class="tag-s">TurtleBot 2</span><span class="tag-s">uFactory SwiftPro</span></div></dd></div></dl></aside>
+  </div>
+  <nav class="p-nav"><a href="turtlebot-exploration-planning.html"><small>← Newer</small>Autonomous exploration &amp; next-best-view inspection</a><a class="next" href="underwater-monocular-depth.html"><small>Older →</small>Lightweight monocular depth estimation for underwater images</a></nav>
+</main>
+<footer><div class="wrap">
+  <span>© <span id="year">2026</span> Jemima Niquen Tapia</span>
+  <span class="mono">Illustrations drawn in SVG · hosted on GitHub Pages</span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

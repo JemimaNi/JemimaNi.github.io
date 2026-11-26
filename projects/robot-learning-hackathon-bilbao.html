@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot learning hackathon — Jemima Niquen Tapia</title>
+<meta name="description" content="Teaching robot arms a manipulation skill with reinforcement learning, using teleoperated leader–follower arms.">
+<meta name="author" content="Jemima Niquen Tapia">
+<meta property="og:title" content="Robot learning hackathon — Jemima Niquen Tapia">
+<meta property="og:description" content="Teaching robot arms a manipulation skill with reinforcement learning, using teleoperated leader–follower arms.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><span class="brand-dot"></span>jemima.niquen</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../#about">About</a></li>
+    <li><a href="../#experience">Experience</a></li>
+    <li><a href="../#projects">Projects</a></li>
+    <li><a href="../#skills">Skills</a></li>
+    <li><a href="../#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="../#projects">← All projects</a></div>
+  <div class="p-head">
+    <div class="eyebrow">MSc · University of Girona</div>
+    <h1>Robot learning hackathon</h1>
+    <p class="summary">A hackathon on robot learning. We worked with a leader–follower pair of robot arms: the human moves the leader, the follower copies it, and the data collected this way feeds the learning of a policy that then runs on the robot.</p>
+    <div class="tags"><span class="tag-s">Reinforcement learning</span><span class="tag-s">Teleoperation</span><span class="tag-s">Robot arms</span></div>
+  </div>
+  <div class="p-hero"><svg class="ill" id="ill-hackathon" viewBox="0 0 400 250" role="img" aria-label="Leader and follower robot arms used to collect demonstrations" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<line class="lnt" x1="20" y1="196" x2="380" y2="196"/>
+<text class="lab" x="62" y="214">LEADER (HUMAN)</text>
+<text class="lab" x="246" y="214">FOLLOWER (ROBOT)</text>
+
+<g transform="translate(100 184)">
+  <rect class="ln fp" x="-18" y="0" width="36" height="12" rx="3"/>
+  <g><animateTransform attributeName="transform" type="rotate" values="0;-25;15;0" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" />
+    <rect class="ln fp" x="-6" y="-56" width="12" height="58" rx="6"/>
+    <g transform="translate(0 -52)"><g><animateTransform attributeName="transform" type="rotate" values="70;95;40;70" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" />
+      <rect class="ln fp" x="-5" y="-50" width="10" height="52" rx="5"/>
+      <circle class="ln fp" r="6"/>
+      <g transform="translate(0 -48)"><g><animateTransform attributeName="transform" type="rotate" values="30;10;55;30" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" />
+        <circle class="ln fp" r="5"/>
+        <path class="ln" d="M-7 -4 L-7 -22 M7 -4 L7 -22 M-7 -4 H7"/>
+      </g></g>
+    </g></g>
+    <circle class="ln fp" r="7"/>
+  </g>
+</g>
+<g transform="translate(568 0) scale(-1 1)">
+<g transform="translate(284 184)">
+  <rect class="ac fp" x="-18" y="0" width="36" height="12" rx="3"/>
+  <g><animateTransform attributeName="transform" type="rotate" values="0;-25;15;0" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" />
+    <rect class="ac fp" x="-6" y="-56" width="12" height="58" rx="6"/>
+    <g transform="translate(0 -52)"><g><animateTransform attributeName="transform" type="rotate" values="70;95;40;70" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" />
+      <rect class="ac fp" x="-5" y="-50" width="10" height="52" rx="5"/>
+      <circle class="ac fp" r="6"/>
+      <g transform="translate(0 -48)"><g><animateTransform attributeName="transform" type="rotate" values="30;10;55;30" dur="4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" />
+        <circle class="ac fp" r="5"/>
+        <path class="ac" d="M-7 -4 L-7 -22 M7 -4 L7 -22 M-7 -4 H7"/>
+      </g></g>
+    </g></g>
+    <circle class="ac fp" r="7"/>
+  </g>
+</g></g>
+<path class="mu" d="M150 84 C 178 58, 214 58, 242 84"/>
+<circle class="fa" r="3"><animateMotion dur="1.4s" repeatCount="indefinite" path="M150 84 C 178 58, 214 58, 242 84"/></circle>
+<text class="lab" x="178" y="54">TELEOP</text>
+<rect class="lnt" x="140" y="8" width="112" height="34" rx="6"/>
+<text x="150" y="21" style="font-size:8px">data → RL policy</text>
+<path class="ac" d="M150 34 L164 31 L178 33 L192 27 L206 29 L220 24 L240 25"><animate attributeName="stroke-dasharray" values="0 120;120 0" dur="3s" repeatCount="indefinite"/></path>
+<text class="lab" x="20" y="240">ROBOT LEARNING HACKATHON · BILBAO</text>
+</svg></div>
+  <div class="p-layout">
+    <article class="p-body"><h2>What we did</h2><ul><li>Set up the leader–follower arms and collected teleoperated data for the task.</li><li>Trained and tested reinforcement-learning policies on the real arm within the hackathon time frame.</li></ul></article>
+    <aside class="aside"><dl><div><dt>When</dt><dd>2026</dd></div><div><dt>Where</dt><dd>Bilbao, Spain</dd></div><div><dt>Team</dt><dd>Hackathon team</dd></div><div><dt>My role</dt><dd>Participant</dd></div><div><dt>Stack</dt><dd><div class="tags"><span class="tag-s">Python</span><span class="tag-s">Reinforcement learning</span><span class="tag-s">Teleoperation</span><span class="tag-s">Robot arms</span></div></dd></div></dl></aside>
+  </div>
+  <nav class="p-nav"><a href="underwater-monocular-depth.html"><small>← Newer</small>Lightweight monocular depth estimation for underwater images</a><a class="next" href="exoskeleton-electronics.html"><small>Older →</small>Lower-limb exoskeleton — sensors &amp; motor communication</a></nav>
+</main>
+<footer><div class="wrap">
+  <span>© <span id="year">2026</span> Jemima Niquen Tapia</span>
+  <span class="mono">Illustrations drawn in SVG · hosted on GitHub Pages</span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lightweight monocular depth estimation for underwater images — Jemima Niquen Tapia</title>
+<meta name="description" content="Comparing Lite-Mono and TinyDepth to recover depth from single images of underwater munition sites.">
+<meta name="author" content="Jemima Niquen Tapia">
+<meta property="og:title" content="Lightweight monocular depth estimation for underwater images — Jemima Niquen Tapia">
+<meta property="og:description" content="Comparing Lite-Mono and TinyDepth to recover depth from single images of underwater munition sites.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><span class="brand-dot"></span>jemima.niquen</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../#about">About</a></li>
+    <li><a href="../#experience">Experience</a></li>
+    <li><a href="../#projects">Projects</a></li>
+    <li><a href="../#skills">Skills</a></li>
+    <li><a href="../#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main class="wrap">
+  <div class="crumb"><a href="../#projects">← All projects</a></div>
+  <div class="p-head">
+    <div class="eyebrow">MSc · University of Girona</div>
+    <h1>Lightweight monocular depth estimation for underwater images</h1>
+    <p class="summary">WWII munitions dumped at sea are hard to detect from colour alone. Depth gives geometric cues, but the data is monocular, so we adapted two lightweight depth networks to the underwater domain.</p>
+    <div class="tags"><span class="tag-s">Deep learning</span><span class="tag-s">PyTorch</span><span class="tag-s">Underwater</span><span class="tag-s">Depth</span></div>
+  </div>
+  <div class="p-hero"><svg class="ill" id="ill-depth" viewBox="0 0 400 250" role="img" aria-label="Underwater RGB image converted into a predicted depth map" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<defs>
+  <linearGradient id="dp-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="var(--ink)" stop-opacity=".9"/>
+    <stop offset=".55" stop-color="var(--teal)" stop-opacity=".8"/>
+    <stop offset="1" stop-color="var(--accent)" stop-opacity=".5"/>
+  </linearGradient>
+  <clipPath id="dp-clip"><rect x="220" y="30" width="0" height="150">
+    <animate attributeName="width" values="0;160;160;0" keyTimes="0;.6;.9;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<text class="lab" x="20" y="22">RGB INPUT</text>
+<g transform="translate(20 0)"><rect class="ln" x="0" y="30" width="160" height="150" rx="5"/><path class="lnt" d="M1 140 Q40 124 80 134 T159 128"/><rect class="ln fp" x="58" y="120" width="54" height="18" rx="9"/><line class="lnt" x1="100" y1="120" x2="100" y2="138"/><ellipse class="ln fp" cx="30" cy="150" rx="18" ry="10"/><ellipse class="ln fp" cx="132" cy="146" rx="14" ry="8"/><circle class="lnt" cx="20" cy="60" r="2"/><circle class="lnt" cx="40" cy="80" r="1.5"/><circle class="lnt" cx="120" cy="70" r="2.5"/><circle class="lnt" cx="140" cy="50" r="1.5"/><circle class="lnt" cx="90" cy="90" r="1.2"/><path class="lnt" d="M110 96 q8 -6 16 0 q-8 6 -16 0 M126 96 l6 -4 v8 z"/></g>
+<line class="ac" x1="20" y1="30" x2="20" y2="180"><animate attributeName="x1" values="20;180;180;20" keyTimes="0;.6;.9;1" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="20;180;180;20" keyTimes="0;.6;.9;1" dur="6s" repeatCount="indefinite"/></line>
+<path class="ln" d="M188 105 H210 M204 99 L210 105 L204 111"/>
+<text class="lab" x="220" y="22">PREDICTED DEPTH</text>
+<rect class="mu" x="220" y="30" width="160" height="150" rx="5"/>
+<g clip-path="url(#dp-clip)"><g transform="translate(220 0)"><rect class="ln" x="0" y="30" width="160" height="150" rx="5"/><rect x="1" y="31" width="158" height="148" rx="4" fill="url(#dp-grad)"/><path d="M1 140 Q40 124 80 134 T159 128 V179 H1 Z" fill="var(--accent)" opacity=".55"/><rect x="58" y="120" width="54" height="18" rx="9" fill="var(--accent)" opacity=".9"/><ellipse cx="30" cy="150" rx="18" ry="10" fill="var(--accent)" opacity=".75"/><ellipse cx="132" cy="146" rx="14" ry="8" fill="var(--accent)" opacity=".7"/></g></g>
+<text x="20" y="204" style="font-size:9px">Lite-Mono</text><text x="96" y="204" style="font-size:9px">AbsRel 0.139</text>
+<text x="220" y="204" style="font-size:9px;fill:var(--accent);font-weight:600">TinyDepth</text><text x="296" y="204" style="font-size:9px;fill:var(--accent);font-weight:600">AbsRel 0.058</text>
+<text class="lab" x="20" y="232">MONOCULAR DEPTH · UNDERWATER UXO SCENES</text>
+</svg></div>
+  <div class="p-layout">
+    <article class="p-body"><h2>Key numbers</h2><div class="metrics"><div class="metric"><b>0.058</b><span>AbsRel TinyDepth (vs 0.139)</span></div><div class="metric"><b>0.98</b><span>δ&lt;1.25 accuracy (vs 0.65)</span></div><div class="metric"><b>0.090</b><span>RMSE (vs 0.326)</span></div></div><h2>Work</h2><ul><li>Turned the self-supervised training pipelines of <strong>Lite-Mono</strong> and <strong>TinyDepth</strong> into supervised ones, using dense depth maps from photogrammetry (Metashape) as ground truth.</li><li>Built the dataset: undistortion, cleaning and image–depth pairing. Compared resolutions, epochs and preprocessing options.</li><li>Quantitative and qualitative evaluation, plus a comparison of training cost and inference speed.</li></ul><h2>Findings</h2><p>TinyDepth (a Transformer-based model) clearly beats Lite-Mono on all metrics but needed up to 5 days of training, compared with about 16 hours for Lite-Mono.</p></article>
+    <aside class="aside"><dl><div><dt>When</dt><dd>Spring 2026</dd></div><div><dt>Where</dt><dd>University of Girona</dd></div><div><dt>Team</dt><dd>Team of 3</dd></div><div><dt>My role</dt><dd>Co-author · training &amp; evaluation</dd></div><div><dt>Stack</dt><dd><div class="tags"><span class="tag-s">PyTorch</span><span class="tag-s">Python</span><span class="tag-s">Lite-Mono</span><span class="tag-s">TinyDepth</span><span class="tag-s">Metashape</span><span class="tag-s">OpenCV</span></div></dd></div></dl></aside>
+  </div>
+  <nav class="p-nav"><a href="mobile-manipulation-task-priority.html"><small>← Newer</small>Task-priority pick-and-place with a mobile manipulator</a><a class="next" href="robot-learning-hackathon-bilbao.html"><small>Older →</small>Robot learning hackathon</a></nav>
+</main>
+<footer><div class="wrap">
+  <span>© <span id="year">2026</span> Jemima Niquen Tapia</span>
+  <span class="mono">Illustrations drawn in SVG · hosted on GitHub Pages</span>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
